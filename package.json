@@ -1,0 +1,16 @@
+{
+  "name": "cops-and-robbers",
+  "private": true,
+  "packageManager": "pnpm@11.17.0",
+  "scripts": {
+    "dev": "pnpm --filter @game/client dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write .",
+    "check": "prettier --check . && pnpm lint && pnpm build"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.0"
+  }
+}
